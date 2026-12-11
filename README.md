@@ -117,3 +117,19 @@ The network outputs Q-values for:
 Training speed depends heavily on CPU/GPU. Start with 500–1000 episodes to verify everything works, then increase the episode count.
 
 This is an educational portfolio project. For a stronger research-style project, compare DQN, Double DQN and Dueling Double DQN using the generated metrics.
+
+
+## Contributing
+
+Contributions are welcome!
+
+If you would like to improve NeuroSnake AI:
+
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Test your changes.
+5. Submit a Pull Request with a clear description.
+
+Suggestions, bug fixes and improvements are appreciated.
+
