@@ -133,3 +133,45 @@ If you would like to improve NeuroSnake AI:
 
 Suggestions, bug fixes and improvements are appreciated.
 
+
+## Troubleshooting
+
+If you face any issues while running NeuroSnake AI, try the following solutions.
+
+### 1. ModuleNotFoundError
+Make sure all required dependencies are installed.
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2. PyTorch Installation Issues
+Check whether PyTorch is installed correctly.
+
+```bash
+python -c "import torch; print(torch.__version__)"
+```
+
+### 3. Pygame Window Issues
+Make sure Pygame is installed correctly.
+
+```bash
+python -c "import pygame; print(pygame.version.ver)"
+```
+
+### 4. Dashboard Not Starting
+Make sure Streamlit is installed.
+
+```bash
+pip install streamlit
+streamlit run dashboard.py
+```
+
+### 5. Model File Not Found
+Ensure that the trained model exists in the `models/` directory before running evaluation.
+
+### Need More Help?
+
+If the issue continues, check the installation steps and verify that all dependencies are installed correctly.
+
+
